@@ -8,7 +8,7 @@
 
 body {
     font-family: "Century Gothic", sans-serif;
-    background-color: #f5f5f5;
+    background-color: #fce4ec;
     min-height: 100vh;
     padding: 20px;
 }
@@ -18,13 +18,12 @@ body {
     margin: 0 auto;
     background-color: white;
     border-radius: 10px;
-    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    box-shadow: 0 0 20px rgba(233, 30, 99, 0.15);
     overflow: hidden;
 }
 
-
 .encabezado {
-    background-color: #007EA7;
+    background-color: #E75480;
     padding: 30px 20px;
     text-align: center;
     color: white;
@@ -43,7 +42,6 @@ body {
     opacity: 0.9;
 }
 
-
 .contenido-principal {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -53,12 +51,12 @@ body {
     min-height: 500px;
 }
 
-/* formularioo */
+/* formulario */
 .formulario-seccion {
     background-color: white;
     padding: 30px;
     border-radius: 10px;
-    border: 2px solid #e9ecef;
+    border: 2px solid #f8bbd0;
 }
 
 .formulario {
@@ -76,29 +74,29 @@ body {
     font-family: "Century Gothic", sans-serif;
     font-weight: bold;
     margin-bottom: 8px;
-    color: #003459;
+    color: #9C1C56;
     font-size: 1.1rem;
 }
 
 .campo input {
     padding: 12px 15px;
-    border: 2px solid #007EA7;
+    border: 2px solid #E75480;
     border-radius: 8px;
     font-size: 16px;
     font-family: "Century Gothic", sans-serif;
     transition: all 0.3s;
-    background-color: #f8f9fa;
+    background-color: #fce4ec;
 }
 
 .campo input:focus {
     outline: none;
-    border-color: #00A8E8;
+    border-color: #FF80AB;
     background-color: white;
-    box-shadow: 0 0 8px rgba(0, 168, 232, 0.3);
+    box-shadow: 0 0 8px rgba(255, 128, 171, 0.4);
 }
 
 .btn-enviar {
-    background-color: #007EA7;
+    background-color: #E75480;
     color: white;
     border: none;
     padding: 15px 25px;
@@ -112,9 +110,9 @@ body {
 }
 
 .btn-enviar:hover {
-    background-color: #00A8E8;
+    background-color: #FF80AB;
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(0, 126, 167, 0.3);
+    box-shadow: 0 5px 15px rgba(231, 84, 128, 0.3);
 }
 
 /* CAJA DE DATOS */
@@ -125,15 +123,15 @@ body {
 }
 
 .caja-datos {
-    background-color: #003459;
+    background-color: #9C1C56;
     color: white;
     padding: 25px;
     border-radius: 10px;
-    border: 3px solid #007EA7;
+    border: 3px solid #E75480;
     width: 100%;
     max-width: 400px;
     position: relative;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 5px 20px rgba(231, 84, 128, 0.3);
 }
 
 .caja-datos h3 {
@@ -148,21 +146,21 @@ body {
     margin-bottom: 15px;
     font-size: 1.1rem;
     padding: 12px;
-    background-color: rgba(0, 168, 232, 0.2);
+    background-color: rgba(255, 128, 171, 0.2);
     border-radius: 5px;
-    border-left: 4px solid #00A8E8;
+    border-left: 4px solid #FF80AB;
     font-family: "Century Gothic", sans-serif;
 }
 
 .info-datos strong {
-    color: #00A8E8;
+    color: #FF80AB;
 }
 
 .btn-cerrar {
     position: absolute;
     top: 10px;
     right: 10px;
-    background-color: #00A8E8;
+    background-color: #FF80AB;
     color: white;
     border: none;
     padding: 5px 10px;
@@ -177,7 +175,7 @@ body {
 }
 
 .btn-cerrar:hover {
-    background-color: #007EA7;
+    background-color: #E75480;
     transform: scale(1.05);
 }
 
@@ -207,15 +205,15 @@ body {
         gap: 20px;
         padding: 20px;
     }
-    
+
     .encabezado h1 {
         font-size: 2rem;
     }
-    
+
     .encabezado {
         padding: 20px 15px;
     }
-    
+
     .formulario-seccion {
         padding: 20px;
     }
